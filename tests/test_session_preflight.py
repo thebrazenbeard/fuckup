@@ -10,6 +10,8 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from fuckup_protocol import (
+import utils.transport
+import utils.session
     CorrectionRevision,
     ExecutionCoordinator,
     InjectionBinding,
