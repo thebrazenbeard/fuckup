@@ -11,6 +11,8 @@ from fuckup_protocol.reference_adapter import ReferenceFileInjector
 from fuckup_protocol.execution import ReadbackDisposition
 
 
+import utils.transport
+import utils.session
 class ReferencePathSecurityTests(unittest.TestCase):
     def setUp(self):
         self.temp = TemporaryDirectory()
